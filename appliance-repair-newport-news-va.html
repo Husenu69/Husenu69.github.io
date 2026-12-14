@@ -21,6 +21,23 @@
 <meta name="theme-color" content="#0d1b2a">
 <link rel="stylesheet" href="/service.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Appliance repair in Newport News", "url": "https://zoltanappliancesrepair.com/appliance-repair-newport-news-va.html", "serviceType": "Appliance repair in Newport News", "provider": {"@id": "https://zoltanappliancesrepair.com/#business"}, "areaServed": {"@type": "AdministrativeArea", "name": "Newport News, VA", "description": "Service is limited to ZIP codes 23603, 23604, 23602, 23608."}}</script>
+<style>
+.zip-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+.zip-links .zip-link {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 66px; padding: 0 12px;
+  border: 2px solid #1d4e89; border-radius: 9px; background: #fff;
+  color: #102d58; font-weight: 700; text-decoration: underline; text-underline-offset: .16em;
+  animation: zip-pulse 1.7s ease-out 3;
+}
+.zip-links .zip-link:hover, .zip-links .zip-link:focus-visible { background: #eaf2fc; }
+.zip-links .zip-link:focus-visible { outline: 3px solid #1d4e89; outline-offset: 3px; }
+@keyframes zip-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(29, 78, 137, .26); }
+  75%, 100% { box-shadow: 0 0 0 6px rgba(29, 78, 137, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .zip-links .zip-link { animation: none; } }
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><a class="brand" href="/"><b>⚙</b> Zoltan Appliance Repair</a><a class="top-call" href="tel:+17578173934">Call</a></div></div>
@@ -28,7 +45,15 @@
 <header class="hero">
 <p class="crumbs"><a href="/">Home</a> / Newport News</p>
 <h1>Appliance Repair in Newport News, VA</h1>
-<p class="lead"><strong>We serve only these Newport News ZIP codes: <a style="text-decoration: underline; text-underline-offset: .15em;" href="https://www.google.com/maps/search/?api=1&amp;query=23603%20Newport%20News%20VA" aria-label="View ZIP code 23603 on Google Maps">23603</a>, <a style="text-decoration: underline; text-underline-offset: .15em;" href="https://www.google.com/maps/search/?api=1&amp;query=23604%20Newport%20News%20VA" aria-label="View ZIP code 23604 on Google Maps">23604</a>, <a style="text-decoration: underline; text-underline-offset: .15em;" href="https://www.google.com/maps/search/?api=1&amp;query=23602%20Newport%20News%20VA" aria-label="View ZIP code 23602 on Google Maps">23602</a>, <a style="text-decoration: underline; text-underline-offset: .15em;" href="https://www.google.com/maps/search/?api=1&amp;query=23608%20Newport%20News%20VA" aria-label="View ZIP code 23608 on Google Maps">23608</a>.</strong> Choose a ZIP code to view the area on Google Maps. We come to your home, find the problem and give you an upfront estimate for parts and labor.</p>
+<p class="lead"><strong>We serve only these Newport News ZIP codes:</strong></p>
+<div class="zip-links" role="group" aria-label="Newport News service area maps">
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23603%20Newport%20News%20VA" aria-label="View ZIP code 23603 on Google Maps">23603</a>
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23604%20Newport%20News%20VA" aria-label="View ZIP code 23604 on Google Maps">23604</a>
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23602%20Newport%20News%20VA" aria-label="View ZIP code 23602 on Google Maps">23602</a>
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23608%20Newport%20News%20VA" aria-label="View ZIP code 23608 on Google Maps">23608</a>
+</div>
+<p class="lead">Tap a ZIP code to open it in Google Maps and check whether your address is in our service area.</p>
+<p class="lead">We come to your home, find the problem and give you an upfront estimate for parts and labor.</p>
 <a class="btn" href="tel:+17578173934"><span>📞</span><span>Call (757) 817-3934</span></a>
 <p class="btn-note">Call to schedule your visit. Monday to Friday, 9 AM – 6 PM.</p>
 <div class="price-box"><span class="price-big">$120</span> <strong>service call</strong>
