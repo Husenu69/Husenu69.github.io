@@ -21,6 +21,23 @@
 <meta name="theme-color" content="#0d1b2a">
 <link rel="stylesheet" href="/service.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Appliance repair in Williamsburg", "url": "https://zoltanappliancesrepair.com/appliance-repair-williamsburg-va.html", "serviceType": "Appliance repair in Williamsburg", "provider": {"@id": "https://zoltanappliancesrepair.com/#business"}, "areaServed": {"@type": "AdministrativeArea", "name": "Williamsburg, VA"}}</script>
+<style>
+.zip-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; }
+.zip-links .zip-link {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 66px; padding: 0 12px;
+  border: 2px solid #1d4e89; border-radius: 9px; background: #fff;
+  color: #102d58; font-weight: 700; text-decoration: underline; text-underline-offset: .16em;
+  animation: zip-pulse 1.7s ease-out 3;
+}
+.zip-links .zip-link:hover, .zip-links .zip-link:focus-visible { background: #eaf2fc; }
+.zip-links .zip-link:focus-visible { outline: 3px solid #1d4e89; outline-offset: 3px; }
+@keyframes zip-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(29, 78, 137, .26); }
+  75%, 100% { box-shadow: 0 0 0 6px rgba(29, 78, 137, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .zip-links .zip-link { animation: none; } }
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><a class="brand" href="/"><b>⚙</b> Zoltan Appliance Repair</a><a class="top-call" href="tel:+17578173934">Call</a></div></div>
@@ -28,6 +45,12 @@
 <header class="hero">
 <p class="crumbs"><a href="/">Home</a> / Williamsburg</p>
 <h1>Appliance Repair in Williamsburg, VA</h1>
+<p class="lead"><strong>Williamsburg ZIP codes we serve:</strong></p>
+<div class="zip-links" role="group" aria-label="Williamsburg service area maps">
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23188%20Williamsburg%20VA" aria-label="View ZIP code 23188 on Google Maps">23188</a>
+  <a class="zip-link" href="https://www.google.com/maps/search/?api=1&amp;query=23185%20Williamsburg%20VA" aria-label="View ZIP code 23185 on Google Maps">23185</a>
+</div>
+<p class="lead">Tap a ZIP code to open it in Google Maps and check whether your address is in our service area.</p>
 <p class="lead">Zoltan Appliance Repair is based in Williamsburg, VA, and serves local households. We come to your home, find the problem and give you an upfront estimate for parts and labor.</p>
 <a class="btn" href="tel:+17578173934"><span>📞</span><span>Call (757) 817-3934</span></a>
 <p class="btn-note">Call to schedule your visit. Monday to Friday, 9 AM – 6 PM.</p>
