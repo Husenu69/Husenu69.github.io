@@ -570,6 +570,52 @@ footer a { color:white; }
     </div>
   </header>
 
+  <!-- ZIP COVERAGE CHECKER -->
+  <section id="zip-checker" aria-labelledby="zip-check-title" style="padding:0 0 12px">
+    <style>
+      #zip-checker .zip-panel{background:#f3f6fa;border:1px solid #dbe3ee;border-radius:16px;padding:20px}
+      #zip-checker .zip-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+      #zip-checker input{flex:1 1 150px;min-width:0;max-width:100%;padding:13px;border:1px solid #8799ae;border-radius:10px;font:inherit;background:#fff;color:#102d58}
+      #zip-checker button,#zip-checker .zip-call{background:#e21b23;color:white;border:0;border-radius:10px;padding:13px 18px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+      #zip-checker input:focus-visible{outline:3px solid #102d58;outline-offset:2px}
+      #zip-checker .zip-call:not([hidden]){display:inline-block;margin-top:10px}
+      #zip-checker .zip-call[hidden]{display:none}
+      #zip-checker #zip-result{margin-top:10px;font-weight:700}
+    </style>
+    <div class="zip-panel">
+      <h2 id="zip-check-title">Do we service your area?</h2>
+      <form id="zip-form" hidden>
+        <label for="zip-input">Enter your 5-digit ZIP code</label>
+        <div class="zip-row">
+          <input id="zip-input" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 23188" required>
+          <button type="submit">Check ZIP code</button>
+        </div>
+      </form>
+      <p id="zip-result" role="status" aria-live="polite"></p>
+      <a id="zip-call" class="zip-call" href="tel:+17578173934" hidden>Call (757) 817-3934 to schedule</a>
+      <noscript><p>Call (757) 817-3934 to check your ZIP code.</p></noscript>
+    </div>
+    <script>
+    (function(){
+      var covered = ['23188','23185','23186','23603','23604','23602','23608','23168'];
+      var form=document.getElementById('zip-form'), input=document.getElementById('zip-input'), result=document.getElementById('zip-result'), call=document.getElementById('zip-call');
+      function reset(){result.textContent='';call.hidden=true;}
+      input.addEventListener('input',reset);
+      form.addEventListener('submit',function(event){
+        event.preventDefault();
+        reset();
+        var zip=input.value.trim();
+        if(!/^\d{5}$/.test(zip)){result.style.color='#c51b2a';result.textContent='Please enter a valid 5-digit ZIP code.';return;}
+        var yes=covered.indexOf(zip)!==-1;
+        result.style.color=yes?'#166534':'#c51b2a';
+        result.textContent=yes?'Great news! We service your area!':'Sorry, your ZIP code is outside our listed service area.';
+        call.hidden=!yes;
+      });
+      form.hidden=false;
+    })();
+    </script>
+  </section>
+
   <!-- HOW IT WORKS -->
   <section>
     <h2>How it works</h2>
